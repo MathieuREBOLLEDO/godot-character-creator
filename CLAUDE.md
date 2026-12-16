@@ -54,7 +54,7 @@ de tâche, mettre PLAN.md à jour).
 
 ## Test
 - Chargement sans erreur, dans un jeu qui utilise l'addon (DungeonTactics) :
-  `"G:\GameEngine\Godot 4.7.2\Godot_v4.7.2-stable_win64_console.exe" --headless --path "G:\Projects\Godot\DungeonTactics" --quit`
+  `"G:\\GameEngine\\Godot 4.8\\Godot_v4.8-stable_win64_console.exe" --headless --path "G:\Projects\Godot\DungeonTactics" --quit`
 - Import : importer/import_cli.gd (commande en tête du fichier).
 - Logique : un script SceneTree lancé avec `-s` (catalogue, CcLook,
   CcSprite) passe en headless.
